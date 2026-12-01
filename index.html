@@ -316,7 +316,11 @@ section::before{content:"";position:absolute;inset:0;pointer-events:none;opacity
 .contact p .gu{font-size:1.05rem;letter-spacing:0;text-transform:none}
 .phones{display:flex;flex-wrap:wrap;justify-content:center;gap:.75rem;margin-top:1rem}
 .phones .btn{margin-top:0;letter-spacing:.04em;font-size:.9rem;padding:.7rem 1.15rem}
-#closing{padding-bottom:calc(6rem + env(safe-area-inset-bottom,0px))}
+#closing{padding-bottom:calc(1.25rem + env(safe-area-inset-bottom,0px))}
+.maker-credit{margin:3.5rem auto 0;padding-top:.85rem;max-width:16rem;border-top:1px solid rgba(250,226,168,.16);
+  font-size:.72rem;letter-spacing:.03em;color:rgba(250,226,168,.55)}
+.maker-credit a{color:inherit;text-decoration:none;border-bottom:1px dotted rgba(250,226,168,.35);transition:color .2s,border-color .2s}
+.maker-credit a:hover{color:var(--gold-bright);border-color:var(--gold-bright)}
 #closing .names .n{font-size:clamp(2.1rem,8.5vw,3.4rem)}
 #closing .from-gu{margin-top:1.5rem;font-family:var(--gu-display);font-size:1.25rem;color:var(--gold-bright)}
 #closing .from-en{margin-top:.5rem;font-family:var(--display);font-size:1.05rem;color:var(--gold-bright);opacity:.9}
@@ -769,6 +773,7 @@ const html = `
       <div class="phones">${C.contact.phones.map(p => `<a class="btn" href="tel:+91${esc(p.num)}">📞 ${both(p.name)} · ${esc(p.num)}</a>`).join("")}</div>
     </div>
     <p class="hashtag" style="margin-top:2rem">${esc(C.hashtag)}</p>
+    <p class="maker-credit">Crafted with &hearts; by <a href="https://www.instagram.com/mynk.vh/" target="_blank" rel="noopener">Mayank (@mynk.vh)</a></p>
   </div>
 </section>
 </main>
